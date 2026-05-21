@@ -68,3 +68,10 @@ body {
     background-color: blue;
     height: 100px;
 }
+
+@media (min-width: 30em) and (max-width: 50em) {
+    .caja1 {
+        height: 200px;
+        background-color: rgb(73, 73, 107);
+    }
+}
